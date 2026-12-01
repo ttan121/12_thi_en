@@ -27,6 +27,41 @@ for (const button of timelineButtons) {
 }
 timelineControls.hidden = false;
 
+const studyMode = document.querySelector("#study-mode");
+const studyModeButtons = [...studyMode.querySelectorAll("[data-mode]")];
+const studyCourse = document.querySelector("#bai-hoc");
+const studyModeKey = "so-tay-cac-thi:v1:study-mode";
+
+function setStudyMode(mode) {
+  studyCourse.dataset.studyMode = mode;
+  for (const button of studyModeButtons) {
+    button.setAttribute("aria-pressed", String(button.dataset.mode === mode));
+  }
+}
+
+let savedStudyMode = "summary";
+try {
+  if (localStorage.getItem(studyModeKey) === "detail") {
+    savedStudyMode = "detail";
+  }
+} catch {
+  // The reader can still switch modes during this visit.
+}
+setStudyMode(savedStudyMode);
+studyMode.hidden = false;
+
+for (const button of studyModeButtons) {
+  button.addEventListener("click", () => {
+    setStudyMode(button.dataset.mode);
+    try {
+      localStorage.setItem(studyModeKey, button.dataset.mode);
+    } catch {
+      // The selected mode remains active during this visit.
+    }
+  });
+}
+
+
 const lessonLinks = [...document.querySelectorAll(".lesson-links a")];
 const completionInputs = [...document.querySelectorAll("[data-completion]")];
 const progress = document.querySelector("#study-progress");
@@ -76,7 +111,7 @@ function updateProgress() {
   for (const input of completionInputs) {
     const link = lessonLinks.find(item => item.hash === "#bai-" + input.dataset.completion);
     link.toggleAttribute("data-done", input.checked);
-    if (input.checked) {
+    if (input.checked && !input.hasAttribute("data-optional")) {
       count += 1;
     }
   }

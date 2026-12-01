@@ -27,7 +27,7 @@ body {
   color: var(--ink);
   font: 1rem/1.65 var(--body-font);
 }
-h1, h2, h3, p { margin: 0; }
+h1, h2, h3, h4, p { margin: 0; }
 a { color: var(--accent-dark); text-underline-offset: .22em; }
 a:hover { color: var(--accent); }
 button, select { font: inherit; }
@@ -292,6 +292,7 @@ code {
 .contents progress::-webkit-progress-bar { background: var(--line); border-radius: 1rem; }
 .contents progress::-webkit-progress-value { background: var(--accent); border-radius: 1rem; }
 .contents progress::-moz-progress-bar { background: var(--accent); border-radius: 1rem; }
+.contents-group { margin: .75rem 0 .14rem; padding-inline: .35rem; color: var(--time-ink); font-size: .875rem; font-weight: 700; }
 .lesson-links { list-style: none; margin: 0; padding: 0; }
 .lesson-links a {
   display: grid;
@@ -314,6 +315,72 @@ code {
 .section-heading { margin-bottom: 1.3rem; }
 .section-heading h2 { font: 600 clamp(1.9rem, 3.4vw, 2.7rem)/1.18 var(--display-font); letter-spacing: -.025em; }
 .section-heading p { margin-top: .4rem; color: var(--muted); }
+.study-mode {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin-bottom: 1rem;
+  padding: .45rem .65rem;
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  background: var(--white);
+}
+.study-mode > span { margin-inline-end: .4rem; color: var(--muted); font-size: .875rem; font-weight: 650; }
+.study-mode button {
+  min-height: 2.5rem;
+  padding: .35rem .65rem;
+  border: 1px solid transparent;
+  border-radius: .38rem;
+  background: transparent;
+  color: var(--accent-dark);
+  font-size: .875rem;
+  font-weight: 650;
+}
+.study-mode button:hover { border-color: #cbbce8; }
+.study-mode button[aria-pressed="true"] { border-color: #cbbce8; background: var(--lavender); }
+[data-study-mode="summary"] .lesson-depth { display: none; }
+
+.lesson-group + .lesson-group { margin-top: 1.8rem; }
+.lesson-group-title { margin-bottom: .55rem; color: var(--time-ink); font: 600 1.35rem/1.4 var(--display-font); }
+.supplement-intro { margin-bottom: .8rem; color: var(--muted); }
+
+.lesson-depth { padding-top: 1rem; margin-top: 1.4rem; border-top: 1px solid var(--line); }
+.lesson-depth > h4:first-child { margin-top: 0; color: var(--time-ink); }
+.lesson-depth > * + * { margin-top: .8rem; }
+.lesson-key { font-weight: 600; }
+.summary-cues { padding: .55rem 0; margin-bottom: 0; border-block: 1px solid var(--line); }
+.summary-cues > div {
+  display: grid;
+  grid-template-columns: minmax(8.5rem, auto) minmax(0, 1fr);
+  gap: .55rem 1rem;
+  padding-block: .3rem;
+}
+.summary-cues dt { color: var(--time-ink); font-size: .875rem; font-weight: 700; }
+.summary-cues dd { margin: 0; }
+.lesson-depth h5 { margin: 1.45rem 0 .55rem; color: var(--ink); font-size: 1rem; line-height: 1.4; }
+.lesson-depth h5 + * { margin-top: 0; }
+.worked-example {
+  padding: .85rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  background: var(--paper);
+}
+.worked-en { font-weight: 700; }
+.worked-en + p { color: var(--muted); }
+.worked-example ol { margin: .65rem 0 0; padding-inline-start: 1.4rem; }
+.worked-example li + li { margin-top: .35rem; }
+.worked-example li::marker { color: var(--accent-dark); font-weight: 700; }
+.lesson-check { padding: .48rem .72rem; border: 1px solid var(--line); border-radius: .45rem; }
+.lesson-check > summary { color: var(--accent-dark); font-size: .875rem; font-weight: 700; cursor: pointer; }
+.lesson-check > p { margin-top: .48rem; }
+
+.tense-comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+.tense-comparison p { padding: .65rem .75rem; border-inline-start: 2px solid var(--time-ink); background: var(--time-paper); }
+.tense-comparison p > strong, .tense-comparison p > span { display: block; }
+.tense-comparison p > span { margin-top: .25rem; color: var(--muted); }
+.question-topic { margin-bottom: .2rem; color: var(--future-ink); font-size: .875rem; font-weight: 650; }
+
 .notation {
   display: grid;
   gap: .28rem;
@@ -384,7 +451,7 @@ code {
 
 .lesson-body { border-top: 1px solid var(--line); padding: clamp(1rem, 3.1vw, 2rem); }
 .lesson-body > * + * { margin-top: .9rem; }
-.lesson-body h3 { margin-top: 1.65rem; font-size: 1.06rem; line-height: 1.4; }
+.lesson-body h4 { margin-top: 1.65rem; font-size: 1.06rem; line-height: 1.4; }
 .lesson-body p { max-width: 73ch; }
 .note {
   padding: .8rem 1rem;
@@ -434,6 +501,7 @@ thead { background: #f3effb; color: var(--accent-dark); }
 .review-table th[scope="rowgroup"] { background: var(--time-paper); color: var(--time-ink); white-space: nowrap; }
 .review-table tr:last-child > * { border-bottom: 0; }
 .review-table tbody + tbody { border-top: 1px solid var(--line); }
+.review-table .tense-name { color: var(--time-ink); font-weight: 600; }
 .review-table a { color: var(--ink); }
 .review-table a:hover { color: var(--accent-dark); }
 .review-tip { margin-top: 1rem; }
@@ -490,7 +558,7 @@ thead { background: #f3effb; color: var(--accent-dark); }
   .contents nav { position: static; max-height: none; padding: 0; }
   .lesson-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 .55rem; }
   .review-table { font-size: .875rem; }
-  .review-table th[scope="rowgroup"] { width: 20%; white-space: normal; }
+  .review-table th[scope="rowgroup"] { width: 16%; white-space: normal; }
 }
 @media (max-width: 32rem) {
   :root { --header-offset: 6.5rem; }
@@ -498,7 +566,15 @@ thead { background: #f3effb; color: var(--accent-dark); }
   .masthead nav { gap: 1.2rem; }
   .hero h1 span { display: block; }
   .lesson-footer { gap: .55rem .9rem; }
-  .review-table th, .review-table td { padding: .55rem .5rem; }
+  .study-mode > span { flex-basis: 100%; }
+  .tense-comparison { grid-template-columns: minmax(0, 1fr); }
+  .summary-cues > div { grid-template-columns: minmax(0, 1fr); gap: .13rem; }
+  .worked-example { padding-inline: .7rem; }
+  .review-table table { table-layout: fixed; }
+  .review-table thead th:nth-child(1) { width: 20%; }
+  .review-table thead th:nth-child(2) { width: 25%; }
+  .review-table thead th:nth-child(3) { width: 23%; }
+  .review-table th, .review-table td { padding: .55rem .375rem; overflow-wrap: anywhere; }
 }
 @media (max-width: 23rem) {
   .wrap { width: calc(100% - 1.5rem); }
