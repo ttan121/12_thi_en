@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Học thì tiếng Anh qua 11 bài giảng tiếng Việt, công thức dễ chép, ví dụ song ngữ và bài tập tự chấm.">
+  <meta name="theme-color" content="#faf9ff">
+  <title>Sổ tay các thì tiếng Anh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Lora:wght@500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="study.js" defer></script>
+</head>
+<body id="dau-trang">
+  <a class="skip-link" href="#noi-dung">Đến nội dung</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="#dau-trang"><span class="book-mark" aria-hidden="true"></span>Sổ tay các thì</a>
+      <nav aria-label="Điều hướng chính">
+        <a href="#bai-hoc">Bài học</a>
+        <a href="#bang-on">Bảng ôn</a>
+        <a href="#luyen-tap">Luyện tập</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="noi-dung" tabindex="-1">
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="hero-kicker">11 bài giảng tiếng Việt</p>
+        <h1 id="hero-title">Sổ tay các thì <span>tiếng Anh</span></h1>
+        <p class="hero-intro">Tìm mốc thời gian, hiểu ý câu, rồi chọn công thức. Mỗi bài có ví dụ song ngữ và một dòng để chép vào vở.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#bai-1">Bắt đầu học</a>
+          <a class="button button-secondary" href="#bang-on">Xem bảng ôn</a>
+        </div>
+      </div>
+
+      <div class="timeline-board" id="timeline-demo">
+        <h2>Một mốc, ba cách kể</h2>
+        <p class="timeline-caption">Cùng nói về việc nấu ăn lúc 8 giờ tối qua.</p>
+        <div class="timeline-switches" role="group" aria-label="Chọn cách kể" hidden>
+          <button type="button" aria-pressed="true" data-view="ongoing">Đang làm</button>
+          <button type="button" aria-pressed="false" data-view="finished">Đã xong</button>
+          <button type="button" aria-pressed="false" data-view="duration">Làm bao lâu</button>
+        </div>
+        <div class="timeline-visual" data-current="ongoing" aria-hidden="true">
+          <div class="timeline-axis"></div>
+          <div class="timeline-action"></div>
+          <div class="timeline-point"></div>
+          <div class="timeline-label">8 giờ tối qua</div>
+          <span class="axis-past">Trước đó</span>
+          <span class="axis-later">Sau đó</span>
+        </div>
+        <div class="timeline-example" aria-live="polite" aria-atomic="true">
+          <p class="timeline-en" lang="en">I was cooking at eight.</p>
+          <p class="timeline-vi">Lúc tám giờ, mình đang nấu ăn.</p>
+        </div>
+        <noscript>
+          <p class="no-script-example"><strong lang="en">I had finished cooking by eight.</strong> Đến tám giờ, mình đã nấu xong.</p>
+          <p class="no-script-example"><strong lang="en">I had been cooking for an hour by eight.</strong> Đến tám giờ, mình đã nấu được một tiếng.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <div class="wrap study-layout">
+      <aside class="contents" aria-label="Mục lục và tiến độ">
+        <nav aria-label="Mục lục bài học">
+          <div class="contents-top">
+            <h2>Mục lục</h2>
+            <span class="progress-text" hidden><span id="lesson-count">0</span>/11 đã học</span>
+          </div>
+          <progress id="study-progress" value="0" max="11" aria-label="Tiến độ học 11 bài" hidden></progress>
+          <ol class="lesson-links">
+            <li><a href="#bai-1"><span aria-hidden="true">01</span>Hiện tại đơn</a></li>
+            <li><a href="#bai-2"><span aria-hidden="true">02</span>Hiện tại tiếp diễn</a></li>
+            <li><a href="#bai-3"><span aria-hidden="true">03</span>Quá khứ đơn</a></li>
+            <li><a href="#bai-4"><span aria-hidden="true">04</span>Hiện tại hoàn thành</a></li>
+            <li><a href="#bai-5"><span aria-hidden="true">05</span>Tương lai đơn</a></li>
+            <li><a href="#bai-6"><span aria-hidden="true">06</span>Quá khứ hoàn thành</a></li>
+            <li><a href="#bai-7"><span aria-hidden="true">07</span>Quá khứ tiếp diễn</a></li>
+            <li><a href="#bai-8"><span aria-hidden="true">08</span>Tương lai tiếp diễn</a></li>
+            <li><a href="#bai-9"><span aria-hidden="true">09</span>Tương lai gần</a></li>
+            <li><a href="#bai-10"><span aria-hidden="true">10</span>Quá khứ hoàn thành tiếp diễn</a></li>
+            <li><a href="#bai-11"><span aria-hidden="true">11</span>Tương lai hoàn thành</a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <section class="course" id="bai-hoc" aria-labelledby="lessons-title">
+        <div class="section-heading">
+          <h2 id="lessons-title">Các bài học</h2>
+          <p>Học theo thứ tự video hoặc mở bài bạn cần ôn.</p>
+        </div>
+        <div class="notation">
+          <p><strong>S</strong> là chủ ngữ. <strong>V1</strong> là nguyên mẫu, <strong>V2</strong> là dạng quá khứ, <strong>V3</strong> là quá khứ phân từ.</p>
+          <p><code lang="en">go → went → gone</code><span class="notation-types"><b>+</b> Khẳng định <b>−</b> Phủ định <b>?</b> Hỏi có/không</span></p>
+        </div>
+        <details class="lesson" id="bai-1" data-time="present" open>
+          <summary>
+            <span class="lesson-number" aria-hidden="true">01</span>
+            <span class="lesson-title"><strong>Hiện tại đơn</strong><span lang="en">Present Simple</span></span>
+          </summary>
+          <div class="lesson-body">
+            <p class="note"><strong>Ghi vở</strong> Dùng cho thói quen, sự thật, trạng thái và lịch trình cố định.</p>
+            <h3>Khi nào dùng?</h3>
+            <ul class="examples">
+              <li><strong>Thói quen</strong><span class="example-en" lang="en">My brother walks to school every day.</span><span class="example-vi">Em trai mình đi bộ đến trường mỗi ngày.</span></li>
+              <li><strong>Sự thật</strong><span class="example-en" lang="en">Plants need light.</span><span class="example-vi">Cây cần ánh sáng.</span></li>
+              <li><strong>Trạng thái hoặc cảm nhận</strong><span class="example-en" lang="en">I know the answer. I hear a noise outside.</span><span class="example-vi">Mình biết đáp án. Mình nghe thấy tiếng động bên ngoài.</span></li>
+              <li><strong>Lịch trình</strong><span class="example-en" lang="en">The bus leaves at seven tomorrow.</span><span class="example-vi">Xe buýt khởi hành lúc bảy giờ ngày mai. Dù có <i lang='en'>tomorrow</i>, giờ chạy đã được ấn định.</span></li>
+            </ul>
+            <h3>Công thức</h3>
+            <div class="table-scroll">
+              <table class="formula-table" aria-label="Công thức hiện tại đơn">
+                <thead><tr><th scope="col">Câu</th><th scope="col">Động từ thường</th><th scope="col">Động từ <i lang="en">be</i></th></tr></thead>
+                <tbody>
+                  <tr><th scope="row" aria-label="Khẳng định">+</th><td><code>S + V1/V-s/es</code></td><td><code>S + am/is/are</code></td></tr>
+                  <tr><th scope="row" aria-label="Phủ định">−</th><td><code>S + do/does not + V1</code></td><td><code>S + am/is/are + not</code></td></tr>
+                  <tr><th scope="row" aria-label="Hỏi có/không">?</th><td><code>Do/Does + S + V1?</code></td><td><code>Am/Is/Are + S?</code></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Mốc 3:55.</strong> <i lang='en'>I/you/we/they</i> và chủ ngữ số nhiều dùng V1. Với ngôi thứ ba số ít, chú ý <i lang='en'>works, watches, studies, plays, has</i>. Sau <i lang='en'>does/doesn’t</i>, động từ về V1. So sánh <i lang='en'>She studies English. She doesn’t study French. Does she study Japanese?</i></p>
+            <p><strong>Từ hay gặp.</strong> <i lang='en'>Usually, often, sometimes, every day, twice a week.</i> Trạng từ tần suất thường đứng trước động từ thường (<i lang='en'>She often walks</i>) và sau <i lang='en'>be</i> (<i lang='en'>She is often early</i>).</p>
+            <div class="lesson-footer">
+              <a href="https://www.youtube.com/watch?v=2rohVIy3v1U&amp;t=235s">Video ZIM (3:55)</a>
+              <a href="https://zim.vn/thi-hien-tai-don-present-simple">Bài viết ZIM</a>
+              <label class="completion" hidden><input type="checkbox" data-completion="1"> Đã học</label>
+            </div>
+          </div>
+        </details>
+
+        <details class="lesson" id="bai-2" data-time="present">
+          <summary>
+            <span class="lesson-number" aria-hidden="true">02</span>
+            <span class="lesson-title"><strong>Hiện tại tiếp diễn</strong><span lang="en">Present Continuous</span></span>
+          </summary>
+          <div class="lesson-body">
+            <p class="note"><strong>Ghi vở</strong> Dùng <code>am/is/are + V-ing</code> cho việc đang diễn ra, tình huống tạm thời hoặc cuộc hẹn đã sắp xếp.</p>
+            <h3>Khi nào dùng?</h3>
+            <ul class="examples">
+              <li><strong>Ngay lúc nói</strong><span class="example-en" lang="en">Be quiet. The baby is sleeping.</span><span class="example-vi">Yên lặng nào. Em bé đang ngủ.</span></li>
+              <li><strong>Tạm thời</strong><span class="example-en" lang="en">I’m staying with my aunt this month.</span><span class="example-vi">Tháng này mình đang ở nhà dì.</span></li>
+              <li><strong>Xu hướng</strong><span class="example-en" lang="en">Food prices are rising.</span><span class="example-vi">Giá thực phẩm đang tăng.</span></li>
+              <li><strong>Cuộc hẹn</strong><span class="example-en" lang="en">I’m meeting Lan at three tomorrow.</span><span class="example-vi">Mình có hẹn gặp Lan lúc ba giờ ngày mai.</span></li>
+              <li><strong>Việc lặp lại gây khó chịu</strong><span class="example-en" lang="en">You’re always leaving the door open!</span><span class="example-vi">Bạn cứ để cửa mở hoài!</span></li>
+            </ul>
+            <h3>Công thức</h3>
+            <dl class="formula-list">
+              <div><dt aria-label="Khẳng định">+</dt><dd><code>S + am/is/are + V-ing</code></dd></div>
+              <div><dt aria-label="Phủ định">−</dt><dd><code>S + am/is/are + not + V-ing</code></dd></div>
+              <div><dt aria-label="Hỏi có/không">?</dt><dd><code>Am/Is/Are + S + V-ing?</code></dd></div>
+            </dl>
+            <p><strong>Cách thêm <i lang='en'>-ing</i>.</strong> <i lang='en'>read → reading, make → making, lie → lying, run → running, begin → beginning.</i> <i lang='en'>Begin</i> có trọng âm cuối nên gấp đôi phụ âm. Với <i lang='en'>open</i>, viết <i lang='en'>opening</i>.</p>
+            <p><strong>Từ hay gặp.</strong> <i lang='en'>Now, at the moment, this week, Look!, Listen!</i> Các động từ chỉ trạng thái như <i lang='en'>know, like, understand</i> thường dùng dạng đơn. Ví dụ <i lang='en'>I understand now.</i></p>
+            <div class="lesson-footer">
+              <a href="https://www.youtube.com/watch?v=_8DXjppSoyk">Video ZIM</a>
+              <a href="https://zim.vn/thi-hien-tai-tiep-dien-present-continuous">Bài viết ZIM</a>
+              <label class="completion" hidden><input type="checkbox" data-completion="2"> Đã học</label>
+            </div>
+          </div>
+        </details>
+
+        <details class="lesson" id="bai-3" data-time="past">
+          <summary>
+            <span class="lesson-number" aria-hidden="true">03</span>
+            <span class="lesson-title"><strong>Quá khứ đơn</strong><span lang="en">Past Simple</span></span>
+          </summary>
+          <div class="lesson-body">
+            <p class="note"><strong>Ghi vở</strong> Kể một việc, thói quen hoặc giai đoạn thuộc về quá khứ.</p>
+            <h3>Khi nào dùng?</h3>
+            <ul class="examples">
+              <li><strong>Một việc đã xảy ra</strong><span class="example-en" lang="en">I bought this bag yesterday.</span><span class="example-vi">Mình mua chiếc túi này hôm qua.</span></li>
+              <li><strong>Thói quen trong quá khứ</strong><span class="example-en" lang="en">When I was a child, I played outside every afternoon.</span><span class="example-vi">Hồi nhỏ, chiều nào mình cũng chơi ngoài trời.</span></li>
+              <li><strong>Giai đoạn đã khép lại</strong><span class="example-en" lang="en">She worked there for six years before she moved away.</span><span class="example-vi">Cô ấy làm ở đó sáu năm trước khi chuyển đi.</span></li>
+            </ul>
+            <h3>Công thức</h3>
+            <div class="table-scroll">
+              <table class="formula-table" aria-label="Công thức quá khứ đơn">
+                <thead><tr><th scope="col">Câu</th><th scope="col">Động từ thường</th><th scope="col">Động từ <i lang="en">be</i></th></tr></thead>
+                <tbody>
+                  <tr><th scope="row" aria-label="Khẳng định">+</th><td><code>S + V2</code></td><td><code>S + was/were</code></td></tr>
+                  <tr><th scope="row" aria-label="Phủ định">−</th><td><code>S + did not + V1</code></td><td><code>S + was/were + not</code></td></tr>
+                  <tr><th scope="row" aria-label="Hỏi có/không">?</th><td><code>Did + S + V1?</code></td><td><code>Was/Were + S?</code></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><strong>Cách chia.</strong> <i lang='en'>I/he/she/it</i> đi với <i lang='en'>was</i>. <i lang='en'>You/we/they</i> đi với <i lang='en'>were</i>. Học các dạng <i lang='en'>worked, danced, studied, played, stopped</i>. Động từ bất quy tắc cần nhớ riêng, ví dụ <i lang='en'>buy → bought</i> và <i lang='en'>go → went</i>.</p>
+            <p><strong>Cần nhớ.</strong> Sau <i lang='en'>did/didn’t</i>, dùng V1. Từ <i lang='en'>She went home</i>, viết <i lang='en'>Did she go home?</i> hoặc <i lang='en'>She didn’t go home.</i></p>
+            <p><strong>Từ hay gặp.</strong> <i lang='en'>Yesterday, last week, two days ago, in 2020.</i></p>
+            <div class="lesson-footer">
+              <a href="https://www.youtube.com/watch?v=lmCBxXztfEY">Video ZIM</a>
+              <a href="https://zim.vn/thi-qua-khu-don-past-simple">Bài viết ZIM</a>
+              <label class="completion" hidden><input type="checkbox" data-completion="3"> Đã học</label>
+            </div>
+          </div>
+        </details>
+
+        <details class="lesson" id="bai-4" data-time="present">
+          <summary>
+            <span class="lesson-number" aria-hidden="true">04</span>
+            <span class="lesson-title"><strong>Hiện tại hoàn thành</strong><span lang="en">Present Perfect</span></span>
+          </summary>
+          <div class="lesson-body">
+            <p class="note"><strong>Ghi vở</strong> Nhìn từ hiện tại về một việc trước đây có liên hệ với bây giờ.</p>
+            <h3>Khi nào dùng?</h3>
+            <ul class="examples">
+              <li><strong>Kết quả còn liên quan</strong><span class="example-en" lang="en">I’ve lost my key. I can’t open the door.</span><span class="example-vi">Mình làm mất chìa khóa rồi. Giờ mình không mở được cửa.</span></li>
+              <li><strong>Trạng thái vẫn còn</strong><span class="example-en" lang="en">I’ve known Mai since 2020.</span><span class="example-vi">Mình quen Mai từ năm 2020 đến nay.</span></li>
+              <li><strong>Trải nghiệm tính đến hiện tại</strong><span class="example-en" lang="en">I’ve visited Huế twice.</span><span class="example-vi">Tính đến nay mình đã đi Huế hai lần.</span></li>
+              <li><strong>Thay đổi gần đây</strong><span class="example-en" lang="en">This town has changed a lot in recent years.</span><span class="example-vi">Thị trấn này đã thay đổi nhiều trong những năm gần đây.</span></li>
+            </ul>
+            <h3>Công thức</h3>
+            <dl class="formula-list">
+              <div><dt aria-label="Khẳng định">+</dt><dd><code>S + have/has + V3</code></dd></div>
+              <div><dt aria-label="Phủ định">−</dt><dd><code>S + have/has not + V3</code></dd></div>
+              <div><dt aria-label="Hỏi có/không">?</dt><dd><code>Have/Has + S + V3?</code></dd></div>
+            </dl>
+            <p><strong>Cách chia.</strong> Dùng <i lang='en'>has</i> với <i lang='en'>he/she/it</i> và <i lang='en'>have</i> với <i lang='en'>I/you/we/they</i>. V3 của <i lang='en'>be</i> là <i lang='en'>been</i>. Ví dụ <i lang='en'>She has been a teacher for ten years.</i></p>
+            <p><strong>Từ hay gặp.</strong> <i lang='en'>Since Monday</i> chỉ mốc bắt đầu, <i lang='en'>for three days</i> chỉ khoảng kéo dài. <i lang='en'>Ever, never, just, already</i> thường đứng giữa <i lang='en'>have/has</i> và V3. <i lang='en'>Yet</i> thường ở cuối câu hỏi hoặc câu phủ định. <i lang='en'>So far</i> nghĩa là “tính đến nay”.</p>
+            <p><strong>So với quá khứ đơn.</strong> <i lang='en'>I lost my key yesterday</i> kể việc hôm qua. <i lang='en'>I’ve lost my key</i> đưa chuyện mất chìa khóa vào tình huống hiện tại. Khi nêu <i lang='en'>yesterday</i> để chỉ lúc mất chìa, dùng quá khứ đơn.</p>
+            <div class="lesson-footer">
+              <a href="https://www.youtube.com/watch?v=PbGnR-5gYpk">Video ZIM</a>
+              <a href="https://zim.vn/thi-hien-tai-hoan-thanh-present-perfect-tense">Bài viết ZIM</a>
+              <label class="completion" hidden><input type="checkbox" data-completion="4"> Đã học</label>
+            </div>
+          </div>
+        </details>
+
+        <details class="lesson" id="bai-5" data-time="future">
+          <summary>
+            <span class="lesson-number" aria-hidden="true">05</span>
+            <span class="lesson-title"><strong>Tương lai đơn</strong><span lang="en">Future Simple</span></span>
+          </summary>
+          <div class="lesson-body">
+            <p class="note"><strong>Ghi vở</strong> Dùng <code>will + V1</code> cho quyết định ngay lúc nói, lời hứa, đề nghị giúp đỡ hoặc dự đoán.</p>
+            <h3>Khi nào dùng?</h3>
+            <ul class="examples">
+              <li><strong>Vừa quyết định</strong><span class="example-en" lang="en">The phone is ringing. I’ll answer it.</span><span class="example-vi">Điện thoại đang reo. Để mình nghe.</span></li>
+              <li><strong>Lời hứa</strong><span class="example-en" lang="en">I’ll send you the notes tonight.</span><span class="example-vi">Tối nay mình sẽ gửi bạn phần ghi chép.</span></li>
+              <li><strong>Dự đoán</strong><span class="example-en" lang="en">I think our team will win.</span><span class="example-vi">Mình nghĩ đội mình sẽ thắng.</span></li>
+              <li><strong>Yêu cầu hoặc rủ cùng làm</strong><span class="example-en" lang="en">Will you close the window, please? Shall we take a break?</span><span class="example-vi">Bạn đóng cửa sổ giúp mình được không? Mình nghỉ một lát nhé?</span></li>
+            </ul>
+            <h3>Công thức</h3>
+            <dl class="formula-list">
+              <div><dt aria-label="Khẳng định">+</dt><dd><code>S + will + V1</code></dd></div>
+              <div><dt aria-label="Phủ định">−</dt><dd><code>S + will not + V1</code></dd></div>
+              <div><dt aria-label="Hỏi có/không">?</dt><dd><code>Will + S + V1?</code></dd></div>
+            </dl>
+            <p><strong>Cách chia.</strong> <i lang='en'>Will not</i> viết gọn là <i lang='en'>won’t</i>. Sau <i lang='en'>will</i>, dùng nguyên mẫu, như <i lang='en'>She will be there</i> và <i lang='en'>He will study tonight.</i></p>
+            <p><strong>Từ hay gặp.</strong> <i lang='en'>Tomorrow, next week, in two days, I think, probably.</i> Khi chọn giữa <i lang='en'>will</i> và <i lang='en'>be going to</i>, xem quyết định có từ trước hay vừa được đưa ra.</p>
+            <div class="lesson-footer">
+              <a href="https://www.youtube.com/watch?v=ziHWgJrmIS0">Video ZIM</a>
+              <a href="https://zim.vn/thi-tuong-lai-don-future-simple-tense">Bài viết ZIM</a>
+              <label class="completion" hidden><input type="checkbox" data-completion="5"> Đã học</label>
+            </div>
+          </div>
+        </details>
+
+        <details class="lesson" id="bai-6" data-time="past">
+          <summary>
+            <span class="lesson-number" aria-hidden="true">06</span>
+            <span class="lesson-title"><strong>Quá khứ hoàn thành</strong><span lang="en">Past Perfect</span></span>
+          </summary>
+          <div class="lesson-body">
+            <p class="note"><strong>Ghi vở</strong> Đứng ở một mốc quá khứ rồi nhìn về việc đã xảy ra trước mốc đó.</p>
+            <h3>Khi nào dùng?</h3>
+            <ul class="examples">
+              <li><strong>Trước một sự kiện</strong><span class="example-en" lang="en">When I arrived, the class had started.</span><span class="example-vi">Khi mình đến, lớp đã bắt đầu rồi. Thứ tự là lớp bắt đầu → mình đến → bây giờ.</span></li>
+              <li><strong>Trước một mốc giờ</strong><span class="example-en" lang="en">By 8 p.m., we had finished dinner.</span><span class="example-vi">Đến tám giờ tối hôm đó, chúng mình đã ăn xong.</span></li>
+              <li><strong>Điều kiện loại 3</strong><span class="example-en" lang="en">If I had left earlier, I would have caught the bus.</span><span class="example-vi">Nếu mình ra khỏi nhà sớm hơn thì đã kịp xe buýt. Thực tế là mình ra muộn và lỡ xe.</span></li>
+            </ul>
+            <h3>Công thức</h3>
+            <dl class="formula-list">
+              <div><dt aria-label="Khẳng định">+</dt><dd><code>S + had + V3</code></dd></div>
+              <div><dt aria-label="Phủ định">−</dt><dd><code>S + had not + V3</code></dd></div>
+              <div><dt aria-label="Hỏi có/không">?</dt><dd><code>Had + S + V3?</code></dd></div>
+            </dl>
+            <p><strong>Cách chia.</strong> Mọi chủ ngữ đều dùng <i lang='en'>had</i>. <i lang='en'>Before</i> và <i lang='en'>after</i> đã cho thấy thứ tự, nên nhiều câu dùng quá khứ đơn ở cả hai vế vẫn tự nhiên. Dùng <code>had + V3</code> khi muốn làm rõ việc gì đã xảy ra rồi ở mốc đang kể.</p>
+            <p><strong>Từ hay gặp.</strong> <i lang='en'>Before, after, by the time, already.</i></p>
+            <div class="lesson-footer">
+              <a href="https://www.youtube.com/watch?v=_DCeOxI6G44">Video ZIM</a>
+              <a href="https://zim.vn/thi-qua-khu-hoan-thanh-past-perfect-tense">Bài viết ZIM</a>
+              <label class="completion" hidden><input type="checkbox" data-completion="6"> Đã học</label>
+            </div>
+          </div>
+        </details>
+
+        <details class="lesson" id="bai-7" data-time="past">
+          <summary>
+            <span class="lesson-number" aria-hidden="true">07</span>
+            <span class="lesson-title"><strong>Quá khứ tiếp diễn</strong><span lang="en">Past Continuous</span></span>
+          </summary>
+          <div class="lesson-body">
+            <p class="note"><strong>Ghi vở</strong> Cho thấy việc đang diễn ra tại một mốc quá khứ.</p>
+            <h3>Khi nào dùng?</h3>
+            <ul class="examples">
+              <li><strong>Đang làm vào giờ đó</strong><span class="example-en" lang="en">At eight last night, I was studying.</span><span class="example-vi">Tám giờ tối qua, mình đang học.</span></li>
+              <li><strong>Hai việc cùng diễn ra (mốc 0:38)</strong><span class="example-en" lang="en">Dad was cleaning the kitchen while Mum was making dinner.</span><span class="example-vi">Bố đang dọn bếp trong lúc mẹ đang nấu bữa tối.</span></li>
+              <li><strong>Một việc xen vào</strong><span class="example-en" lang="en">I was taking a shower when the phone rang.</span><span class="example-vi">Mình đang tắm thì điện thoại reo. <i lang='en'>Was taking</i> là việc đang diễn ra. <i lang='en'>Rang</i> là sự kiện xen vào.</span></li>
+              <li><strong>Việc lặp lại từng gây khó chịu</strong><span class="example-en" lang="en">He was always interrupting me in class.</span><span class="example-vi">Hồi đó anh ấy cứ ngắt lời mình trong lớp.</span></li>
+            </ul>
+            <h3>Công thức</h3>
+            <dl class="formula-list">
+              <div><dt aria-label="Khẳng định">+</dt><dd><code>S + was/were + V-ing</code></dd></div>
+              <div><dt aria-label="Phủ định">−</dt><dd><code>S + was/were + not + V-ing</code></dd></div>
+              <div><dt aria-label="Hỏi có/không">?</dt><dd><code>Was/Were + S + V-ing?</code></dd></div>
+            </dl>
+            <p><strong>Từ hay gặp.</strong> <i lang='en'>At 8 last night, while, when.</i> Khi có hai hành động, hãy tìm việc đang diễn ra và sự kiện xảy đến trước khi chia động từ.</p>
+            <div class="lesson-footer">
+              <a href="https://www.youtube.com/watch?v=ygcboZ7Jpvs&amp;t=38s">Video ZIM (0:38)</a>
+              <a href="https://zim.vn/thi-qua-khu-tiep-dien-past-continuous">Bài viết ZIM</a>
+              <label class="completion" hidden><input type="checkbox" data-completion="7"> Đã học</label>
+            </div>
+          </div>
+        </details>
+
+        <details class="lesson" id="bai-8" data-time="future">
+          <summary>
+            <span class="lesson-number" aria-hidden="true">08</span>
+            <span class="lesson-title"><strong>Tương lai tiếp diễn</strong><span lang="en">Future Continuous</span></span>
+          </summary>
+          <div class="lesson-body">
+            <p class="note"><strong>Ghi vở</strong> Đặt mình ở một mốc tương lai rồi hỏi lúc đó sẽ đang làm gì.</p>
+            <h3>Khi nào dùng?</h3>
+            <ul class="examples">
+              <li><strong>Tại một giờ trong tương lai</strong><span class="example-en" lang="en">At nine tomorrow morning, I’ll be taking an exam.</span><span class="example-vi">Chín giờ sáng mai, mình sẽ đang làm bài thi.</span></li>
+              <li><strong>Lấy một sự kiện làm mốc</strong><span class="example-en" lang="en">I’ll be working when you arrive.</span><span class="example-vi">Khi bạn đến, mình sẽ đang làm việc. <i lang='en'>When you arrive</i> dùng hiện tại đơn dù đang nói về ngày mai.</span></li>
+              <li><strong>Hỏi lịch sự về kế hoạch</strong><span class="example-en" lang="en">Will you be using the laptop this evening?</span><span class="example-vi">Tối nay bạn có dùng máy tính không? Có thể hỏi như vậy trước khi mượn máy.</span></li>
+            </ul>
+            <h3>Công thức</h3>
+            <dl class="formula-list">
+              <div><dt aria-label="Khẳng định">+</dt><dd><code>S + will be + V-ing</code></dd></div>
+              <div><dt aria-label="Phủ định">−</dt><dd><code>S + won’t be + V-ing</code></dd></div>
+              <div><dt aria-label="Hỏi có/không">?</dt><dd><code>Will + S + be + V-ing?</code></dd></div>
+            </dl>
+            <p><strong>Mốc hay gặp.</strong> <i lang='en'>At nine tomorrow, this time next week, all afternoon.</i> Mốc cho biết lúc người nói hình dung hoạt động đang diễn ra.</p>
+            <div class="lesson-footer">
+              <a href="https://www.youtube.com/watch?v=7d0MpOr9x0o">Video ZIM</a>
+              <a href="https://zim.vn/thi-tuong-lai-tiep-dien-future-continuous">Bài viết ZIM</a>
+              <label class="completion" hidden><input type="checkbox" data-completion="8"> Đã học</label>
+            </div>
+          </div>
+        </details>
+
+        <details class="lesson" id="bai-9" data-time="future">
+          <summary>
+            <span class="lesson-number" aria-hidden="true">09</span>
+            <span class="lesson-title"><strong>Tương lai gần</strong><span lang="en">Be going to</span></span>
+          </summary>
+          <div class="lesson-body">
+            <p class="note"><strong>Ghi vở</strong> Dùng <i lang='en'>be going to</i> khi đã có dự định hoặc thấy dấu hiệu hiện tại để dự đoán.</p>
+            <h3>Khi nào dùng?</h3>
+            <ul class="examples">
+              <li><strong>Dự định đã có</strong><span class="example-en" lang="en">I’m going to take an English course next summer.</span><span class="example-vi">Mình dự định học một khóa tiếng Anh vào mùa hè tới.</span></li>
+              <li><strong>Có dấu hiệu</strong><span class="example-en" lang="en">Look at that glass on the edge. It’s going to fall.</span><span class="example-vi">Nhìn cái ly sát mép bàn kìa. Nó sắp rơi rồi.</span></li>
+            </ul>
+            <h3>Công thức</h3>
+            <dl class="formula-list">
+              <div><dt aria-label="Khẳng định">+</dt><dd><code>S + am/is/are + going to + V1</code></dd></div>
+              <div><dt aria-label="Phủ định">−</dt><dd><code>S + am/is/are + not + going to + V1</code></dd></div>
+              <div><dt aria-label="Hỏi có/không">?</dt><dd><code>Am/Is/Are + S + going to + V1?</code></dd></div>
+            </dl>
+            <p><strong>Cùng một việc, hai ngữ cảnh.</strong> Bạn vừa nghe tin nhà hết sữa và quyết định đi mua → <i lang='en'>I’ll buy some milk.</i> Bạn đã có ý định mua sữa trên đường về → <i lang='en'>I’m going to buy some milk on my way home.</i></p>
+            <p><strong>Từ hay gặp.</strong> <i lang='en'>Tomorrow, next week, in 45 minutes.</i> Cấu trúc này cũng dùng cho kế hoạch ở xa như <i lang='en'>next summer</i>.</p>
+            <div class="lesson-footer">
+              <a href="https://www.youtube.com/watch?v=0Y_o_rSYiVI">Video ZIM</a>
+              <a href="https://zim.vn/thi-tuong-lai-gan">Bài viết ZIM</a>
+              <label class="completion" hidden><input type="checkbox" data-completion="9"> Đã học</label>
+            </div>
+          </div>
+        </details>
+
+        <details class="lesson" id="bai-10" data-time="past">
+          <summary>
+            <span class="lesson-number" aria-hidden="true">10</span>
+            <span class="lesson-title"><strong>Quá khứ hoàn thành tiếp diễn</strong><span lang="en">Past Perfect Continuous</span></span>
+          </summary>
+          <div class="lesson-body">
+            <p class="note"><strong>Ghi vở</strong> Đến một mốc quá khứ, việc đó đã diễn ra được bao lâu?</p>
+            <h3>Khi nào dùng?</h3>
+            <ul class="examples">
+              <li><strong>Quá trình kéo dài tới một mốc</strong><span class="example-en" lang="en">When the bus arrived, we had been waiting for forty minutes.</span><span class="example-vi">Khi xe buýt đến, chúng mình đã chờ được 40 phút.</span></li>
+              <li><strong>Nguyên nhân ở quá khứ</strong><span class="example-en" lang="en">Her eyes were tired because she had been reading all afternoon.</span><span class="example-vi">Mắt cô ấy mỏi vì đã đọc suốt buổi chiều. Hoạt động có thể còn diễn ra hoặc vừa dừng ở mốc ấy.</span></li>
+            </ul>
+            <h3>Công thức</h3>
+            <dl class="formula-list">
+              <div><dt aria-label="Khẳng định">+</dt><dd><code>S + had been + V-ing</code></dd></div>
+              <div><dt aria-label="Phủ định">−</dt><dd><code>S + hadn’t been + V-ing</code></dd></div>
+              <div><dt aria-label="Hỏi có/không">?</dt><dd><code>Had + S + been + V-ing?</code></dd></div>
+            </dl>
+            <p><strong>So với quá khứ hoàn thành.</strong> <i lang='en'>By noon, she had written three pages</i> nhấn vào kết quả là <strong>ba trang</strong>. <i lang='en'>By noon, she had been writing for two hours</i> nhấn vào <strong>hai tiếng viết</strong>.</p>
+            <p><strong>Từ hay gặp.</strong> <i lang='en'>For forty minutes, all morning, by the time, before.</i></p>
+            <div class="lesson-footer">
+              <a href="https://www.youtube.com/watch?v=nOid1SbUo1k">Video ZIM</a>
+              <a href="https://zim.vn/thi-qua-khu-hoan-thanh-tiep-dien-past-perfect-continuous">Bài viết ZIM</a>
+              <label class="completion" hidden><input type="checkbox" data-completion="10"> Đã học</label>
+            </div>
+          </div>
+        </details>
+
+        <details class="lesson" id="bai-11" data-time="future">
+          <summary>
+            <span class="lesson-number" aria-hidden="true">11</span>
+            <span class="lesson-title"><strong>Tương lai hoàn thành</strong><span lang="en">Future Perfect</span></span>
+          </summary>
+          <div class="lesson-body">
+            <p class="note"><strong>Ghi vở</strong> Đến một mốc tương lai, việc gì sẽ đã xong?</p>
+            <h3>Khi nào dùng?</h3>
+            <ul class="examples">
+              <li><strong>Trước hoặc đúng hạn</strong><span class="example-en" lang="en">By Friday, I’ll have finished the report.</span><span class="example-vi">Chậm nhất đến thứ Sáu, mình sẽ làm xong báo cáo.</span></li>
+              <li><strong>Trước một sự kiện tương lai</strong><span class="example-en" lang="en">By the time you get home, I’ll have cooked dinner.</span><span class="example-vi">Đến lúc bạn về nhà, mình sẽ nấu xong bữa tối. <i lang='en'>You get home</i> dùng hiện tại đơn trong mệnh đề chỉ thời gian.</span></li>
+            </ul>
+            <h3>Công thức</h3>
+            <dl class="formula-list">
+              <div><dt aria-label="Khẳng định">+</dt><dd><code>S + will have + V3</code></dd></div>
+              <div><dt aria-label="Phủ định">−</dt><dd><code>S + won’t have + V3</code></dd></div>
+              <div><dt aria-label="Hỏi có/không">?</dt><dd><code>Will + S + have + V3?</code></dd></div>
+            </dl>
+            <p><strong>So với tương lai tiếp diễn.</strong> <i lang='en'>At nine, I’ll be writing the report</i> nghĩa là chín giờ sẽ đang viết. <i lang='en'>By nine, I’ll have written the report</i> nghĩa là đến chín giờ sẽ viết xong.</p>
+            <p><strong>Mốc hay gặp.</strong> <i lang='en'>By Friday, by then, by the end of the month, by the time.</i> <i lang='en'>At nine</i> là “vào lúc chín giờ”. <i lang='en'>By nine</i> là “chậm nhất đến chín giờ”.</p>
+            <div class="lesson-footer">
+              <a href="https://www.youtube.com/watch?v=OmjAJXeKeIg">Video ZIM</a>
+              <a href="https://zim.vn/thi-tuong-lai-hoan-thanh-future-perfect">Bài viết ZIM</a>
+              <label class="completion" hidden><input type="checkbox" data-completion="11"> Đã học</label>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <section class="course review" id="bang-on" aria-labelledby="review-title">
+        <div class="section-heading">
+          <h2 id="review-title">Bảng ôn nhanh</h2>
+          <p>Tìm mốc thời gian trước. Sau đó chọn ý bạn muốn nói.</p>
+        </div>
+        <div class="review-table table-scroll" role="region" aria-label="Bảng ôn 11 bài" tabindex="0">
+          <table>
+            <thead><tr><th scope="col">Mốc nhìn</th><th scope="col">Ý muốn nói</th><th scope="col">Ví dụ</th></tr></thead>
+            <tbody data-time="present">
+              <tr><th scope="rowgroup" rowspan="3">Hiện tại</th><td><a href="#bai-1">Việc thường làm</a></td><td lang="en">I work every day.</td></tr>
+              <tr><td><a href="#bai-2">Đang làm</a></td><td lang="en">I’m working now.</td></tr>
+              <tr><td><a href="#bai-4">Kết quả tính đến bây giờ</a></td><td lang="en">I’ve finished my work.</td></tr>
+            </tbody>
+            <tbody data-time="past">
+              <tr><th scope="rowgroup" rowspan="4">Quá khứ</th><td><a href="#bai-3">Việc đã xảy ra</a></td><td lang="en">I worked yesterday.</td></tr>
+              <tr><td><a href="#bai-7">Lúc đó đang làm</a></td><td lang="en">I was working at eight.</td></tr>
+              <tr><td><a href="#bai-6">Lúc đó đã làm xong</a></td><td lang="en">I had finished by eight.</td></tr>
+              <tr><td><a href="#bai-10">Lúc đó đã làm bao lâu</a></td><td lang="en">I had been working for two hours.</td></tr>
+            </tbody>
+            <tbody data-time="future">
+              <tr><th scope="rowgroup" rowspan="4">Tương lai</th><td><a href="#bai-5">Vừa quyết định sẽ làm</a></td><td lang="en">I’ll work tonight.</td></tr>
+              <tr><td><a href="#bai-9">Đã có ý định làm</a></td><td lang="en">I’m going to work tonight.</td></tr>
+              <tr><td><a href="#bai-8">Đến giờ đó sẽ đang làm</a></td><td lang="en">I’ll be working at eight.</td></tr>
+              <tr><td><a href="#bai-11">Đến giờ đó sẽ làm xong</a></td><td lang="en">I’ll have finished by eight.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note review-tip"><strong>Mẹo dựng công thức</strong> Tiếp diễn có <code>be + V-ing</code>. Hoàn thành có <code>have + V3</code>. Khi ghép hai ý, <i lang="en">be</i> chuyển thành <i lang="en">been</i>, như <i lang="en">had been working</i>.</p>
+      </section>
+
+      <section class="course practice" id="luyen-tap" aria-labelledby="practice-title">
+        <div class="section-heading">
+          <h2 id="practice-title">Tự kiểm tra</h2>
+          <p>Mỗi câu ôn một bài. Thử chọn đáp án trước khi xem lời giải.</p>
+        </div>
+        <form id="quiz">
+          <ol class="questions">
+            <li>
+              <label for="q1" lang="en">My sister usually ___ to school.</label>
+              <select id="q1" aria-describedby="f1" data-correct="walks">
+                <option value="">Chọn đáp án</option>
+                <option lang="en">walks</option>
+                <option lang="en">walk</option>
+                <option lang="en">is walking</option>
+              </select>
+              <p class="question-feedback" id="f1" hidden></p>
+            </li>
+            <li>
+              <label for="q2" lang="en">Listen! Someone ___ at the door.</label>
+              <select id="q2" aria-describedby="f2" data-correct="is knocking">
+                <option value="">Chọn đáp án</option>
+                <option lang="en">knocked</option>
+                <option lang="en">knocks</option>
+                <option lang="en">is knocking</option>
+              </select>
+              <p class="question-feedback" id="f2" hidden></p>
+            </li>
+            <li>
+              <label for="q3" lang="en">We ___ this table last month.</label>
+              <select id="q3" aria-describedby="f3" data-correct="bought">
+                <option value="">Chọn đáp án</option>
+                <option lang="en">have bought</option>
+                <option lang="en">bought</option>
+                <option lang="en">buy</option>
+              </select>
+              <p class="question-feedback" id="f3" hidden></p>
+            </li>
+            <li>
+              <label for="q4" lang="en">I ___ her since 2020, and we still talk every week.</label>
+              <select id="q4" aria-describedby="f4" data-correct="have known">
+                <option value="">Chọn đáp án</option>
+                <option lang="en">knew</option>
+                <option lang="en">am knowing</option>
+                <option lang="en">have known</option>
+              </select>
+              <p class="question-feedback" id="f4" hidden></p>
+            </li>
+            <li>
+              <label for="q5" lang="en">“The phone is ringing.” “I ___ it.”</label>
+              <select id="q5" aria-describedby="f5" data-correct="will answer">
+                <option value="">Chọn đáp án</option>
+                <option lang="en">will answer</option>
+                <option lang="en">answered</option>
+                <option lang="en">have answered</option>
+              </select>
+              <p class="question-feedback" id="f5" hidden></p>
+            </li>
+            <li>
+              <label for="q6" lang="en">When I got to the station, the train ___.</label>
+              <select id="q6" aria-describedby="f6" data-correct="had already left">
+                <option value="">Chọn đáp án</option>
+                <option lang="en">has already left</option>
+                <option lang="en">had already left</option>
+                <option lang="en">will already leave</option>
+              </select>
+              <p class="question-feedback" id="f6" hidden></p>
+            </li>
+            <li>
+              <label for="q7" lang="en">At eight last night, I ___ dinner. I was halfway through.</label>
+              <select id="q7" aria-describedby="f7" data-correct="was cooking">
+                <option value="">Chọn đáp án</option>
+                <option lang="en">had cooked</option>
+                <option lang="en">am cooking</option>
+                <option lang="en">was cooking</option>
+              </select>
+              <p class="question-feedback" id="f7" hidden></p>
+            </li>
+            <li>
+              <label for="q8" lang="en">Don’t call at nine tomorrow. I ___ my exam then.</label>
+              <select id="q8" aria-describedby="f8" data-correct="will be taking">
+                <option value="">Chọn đáp án</option>
+                <option lang="en">will be taking</option>
+                <option lang="en">have taken</option>
+                <option lang="en">was taking</option>
+              </select>
+              <p class="question-feedback" id="f8" hidden></p>
+            </li>
+            <li>
+              <label for="q9" lang="en">Look! That glass is sliding off the table. It ___!</label>
+              <select id="q9" aria-describedby="f9" data-correct="is going to break">
+                <option value="">Chọn đáp án</option>
+                <option lang="en">had broken</option>
+                <option lang="en">is going to break</option>
+                <option lang="en">has broken</option>
+              </select>
+              <p class="question-feedback" id="f9" hidden></p>
+            </li>
+            <li>
+              <label for="q10" lang="en">Her legs were tired because she ___ for three hours.</label>
+              <select id="q10" aria-describedby="f10" data-correct="had been walking">
+                <option value="">Chọn đáp án</option>
+                <option lang="en">will be walking</option>
+                <option lang="en">has been walking</option>
+                <option lang="en">had been walking</option>
+              </select>
+              <p class="question-feedback" id="f10" hidden></p>
+            </li>
+            <li>
+              <label for="q11" lang="en">By the time you arrive, we ___ dinner.</label>
+              <select id="q11" aria-describedby="f11" data-correct="will have finished">
+                <option value="">Chọn đáp án</option>
+                <option lang="en">will have finished</option>
+                <option lang="en">had finished</option>
+                <option lang="en">have finished</option>
+              </select>
+              <p class="question-feedback" id="f11" hidden></p>
+            </li>
+          </ol>
+          <div class="quiz-actions" hidden>
+            <button class="button button-primary" type="submit">Chấm bài</button>
+            <button class="button button-secondary" type="reset">Làm lại</button>
+            <p class="quiz-result" id="quiz-result" role="status" aria-atomic="true"></p>
+          </div>
+        </form>
+        <details class="answer-key">
+          <summary>Đáp án và giải thích</summary>
+          <ol id="answer-explanations">
+            <li><strong lang="en">walks</strong><span>Thói quen và chủ ngữ là “my sister”.</span></li>
+            <li><strong lang="en">is knocking</strong><span>Tiếng gõ đang xảy ra.</span></li>
+            <li><strong lang="en">bought</strong><span>“Last month” đặt việc mua trong tháng trước.</span></li>
+            <li><strong lang="en">have known</strong><span>Quen từ năm 2020 và vẫn quen nhau.</span></li>
+            <li><strong lang="en">will answer</strong><span>Quyết định ngay khi nghe điện thoại reo.</span></li>
+            <li><strong lang="en">had already left</strong><span>Tàu rời ga trước lúc mình đến.</span></li>
+            <li><strong lang="en">was cooking</strong><span>Lúc tám giờ tối qua, việc nấu đang dở.</span></li>
+            <li><strong lang="en">will be taking</strong><span>Chín giờ mai sẽ đang thi.</span></li>
+            <li><strong lang="en">is going to break</strong><span>Cái ly đang trượt khỏi bàn, nên có căn cứ để dự đoán.</span></li>
+            <li><strong lang="en">had been walking</strong><span>Việc đi bộ kéo dài ba giờ dẫn đến tình trạng mỏi chân.</span></li>
+            <li><strong lang="en">will have finished</strong><span>Bữa tối sẽ xong chậm nhất lúc bạn đến.</span></li>
+          </ol>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Bài giảng biên soạn từ 11 video của ZIM Academy. Ví dụ và bài tập được soạn lại để tự học.</p>
+      <a href="#dau-trang">Về đầu trang</a>
+    </div>
+  </footer>
+</body>
+</html>
