@@ -1,27 +1,36 @@
 "use strict";
 
 const timeline = document.querySelector("#timeline-demo");
-const timelineControls = timeline.querySelector(".timeline-switches");
+const timelineControls = timeline.querySelector(".timeline-controls");
 const timelineButtons = [...timelineControls.querySelectorAll("button")];
 const timelineGraphic = timeline.querySelector(".timeline-visual");
-const timelineEnglish = timeline.querySelector(".timeline-en");
-const timelineVietnamese = timeline.querySelector(".timeline-vi");
-
-const timelineExamples = {
-  ongoing: ["I was cooking at eight.", "Lúc tám giờ, mình đang nấu ăn."],
-  finished: ["I had finished cooking by eight.", "Đến tám giờ, mình đã nấu xong."],
-  duration: ["I had been cooking for an hour by eight.", "Đến tám giờ, mình đã nấu được một tiếng."],
+const timelineLesson = timeline.querySelector(".timeline-lesson");
+const examplesByTime = {
+  past: { simple: 3, ongoing: 7, finished: 6, duration: 10 },
+  present: { simple: 1, ongoing: 2, finished: 4, duration: 12 },
+  future: { simple: 5, ongoing: 8, finished: 11, duration: 13 },
 };
 
 for (const button of timelineButtons) {
   button.addEventListener("click", () => {
-    const view = button.dataset.view;
-    const [english, vietnamese] = timelineExamples[view];
+    const time = button.dataset.timeChoice ?? timelineGraphic.dataset.time;
+    const view = button.dataset.view ?? timelineGraphic.dataset.current;
+    const lessonId = "bai-" + examplesByTime[time][view];
+    const lesson = document.getElementById(lessonId);
+    const example = lesson.querySelector(".tense-scene");
+
+    timelineGraphic.dataset.time = time;
     timelineGraphic.dataset.current = view;
-    timelineEnglish.textContent = english;
-    timelineVietnamese.textContent = vietnamese;
+    timelineGraphic.querySelector(".timeline-label").textContent = example.dataset.moment;
+    timeline.querySelector(".timeline-name").textContent = lesson.querySelector(".lesson-title strong").textContent;
+    for (const part of ["en", "vi", "why"]) {
+      const source = example.querySelector(".scene-" + part);
+      timeline.querySelector(".timeline-" + part).replaceChildren(...[...source.childNodes].map(node => node.cloneNode(true)));
+    }
+    timelineLesson.href = "#" + lessonId;
     for (const control of timelineButtons) {
-      control.setAttribute("aria-pressed", String(control === button));
+      const selected = control.dataset.timeChoice === time || control.dataset.view === view;
+      control.setAttribute("aria-pressed", String(selected));
     }
   });
 }
@@ -211,3 +220,41 @@ quiz.addEventListener("reset", () => {
   hasGraded = false;
   quizResult.textContent = "";
 });
+
+const verbControls = document.querySelector("#verb-controls");
+const verbSearch = document.querySelector("#verb-search");
+const verbTable = document.querySelector("#verb-table");
+const verbResult = document.querySelector("#verb-result");
+const verbEmpty = document.querySelector("#verb-empty");
+
+function normalizeVerbSearch(text) {
+  return text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replaceAll("đ", "d");
+}
+
+const verbSections = [...verbTable.tBodies].map(body => ({
+  body,
+  rows: [...body.querySelectorAll("[data-verb]")].map(row => ({
+    row,
+    text: normalizeVerbSearch([...row.cells].map(cell => cell.textContent).join(" ")),
+  })),
+}));
+
+verbSearch.addEventListener("input", () => {
+  const terms = normalizeVerbSearch(verbSearch.value).trim().split(/\s+/).filter(Boolean);
+  let count = 0;
+  for (const { body, rows } of verbSections) {
+    let sectionCount = 0;
+    for (const { row, text } of rows) {
+      const matches = terms.every(term => text.includes(term));
+      row.hidden = !matches;
+      if (matches) sectionCount += 1;
+    }
+    body.hidden = sectionCount === 0;
+    count += sectionCount;
+  }
+  verbResult.textContent = count + " động từ";
+  verbTable.hidden = count === 0;
+  verbEmpty.hidden = count > 0;
+  verbTable.parentElement.scrollTop = 0;
+});
+verbControls.hidden = false;

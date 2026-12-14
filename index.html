@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Học 12 thì tiếng Anh theo ba mốc thời gian, với công thức, ví dụ song ngữ, chế độ học chi tiết và bài tập tự chấm.">
-  <meta name="theme-color" content="#faf9ff">
+  <meta name="theme-color" content="#f5f8f8">
+  <script src="theme.js"></script>
   <title>Sổ tay 12 thì tiếng Anh</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,47 +21,62 @@
       <nav aria-label="Điều hướng chính">
         <a href="#bai-hoc">Bài học</a>
         <a href="#bang-on">Bảng ôn</a>
+        <a href="#tra-cuu">Tra cứu</a>
         <a href="#luyen-tap">Luyện tập</a>
       </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" hidden>
+        <span class="theme-icon" aria-hidden="true"></span>
+        Nền tối
+      </button>
     </div>
   </header>
 
   <main id="noi-dung" tabindex="-1">
-    <section class="wrap hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="hero-kicker">12 thì, 3 mốc thời gian</p>
-        <h1 id="hero-title">Sổ tay các thì <span>tiếng Anh</span></h1>
-        <p class="hero-intro">Tìm mốc thời gian, hiểu ý câu, rồi chọn công thức. Chép phần tóm tắt vào vở và đọc bài giải để hiểu cách chọn thì.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#bai-hoc">Bắt đầu học</a>
-          <a class="button button-secondary" href="#bang-on">Xem bảng ôn</a>
+    <section class="hero-band" aria-labelledby="hero-title">
+      <div class="wrap hero">
+        <div class="hero-copy">
+          <h1 id="hero-title">Hiểu 12 thì <span>qua ví dụ</span></h1>
+          <p class="hero-intro">Theo dõi buổi học của Mai để thấy câu thay đổi thế nào khi bạn đổi mốc thời gian hoặc đổi điều muốn nói.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#bai-hoc">Bắt đầu học</a>
+            <a class="button button-secondary" href="#bang-on">Xem bảng ôn</a>
+          </div>
         </div>
-      </div>
 
-      <div class="timeline-board" id="timeline-demo">
-        <h2>Một mốc, ba cách kể</h2>
-        <p class="timeline-caption">Cùng nói về việc nấu ăn lúc 8 giờ tối qua.</p>
-        <div class="timeline-switches" role="group" aria-label="Chọn cách kể" hidden>
-          <button type="button" aria-pressed="true" data-view="ongoing">Đang làm</button>
-          <button type="button" aria-pressed="false" data-view="finished">Đã xong</button>
-          <button type="button" aria-pressed="false" data-view="duration">Làm bao lâu</button>
+        <div class="timeline-board" id="timeline-demo">
+          <h2>Đổi mốc, đổi cách kể</h2>
+          <p class="timeline-caption">Chọn một mốc và một cách nhìn để đổi câu về buổi học của Mai.</p>
+          <div class="timeline-controls" hidden>
+            <div class="timeline-switches" role="group" aria-label="Mốc thời gian">
+              <span class="timeline-control-label" aria-hidden="true">Mốc</span>
+              <button type="button" aria-pressed="false" data-time-choice="past">Quá khứ</button>
+              <button type="button" aria-pressed="true" data-time-choice="present">Hiện tại</button>
+              <button type="button" aria-pressed="false" data-time-choice="future">Tương lai</button>
+            </div>
+            <div class="timeline-switches" role="group" aria-label="Cách nhìn hành động">
+              <span class="timeline-control-label" aria-hidden="true">Cách nhìn</span>
+              <button type="button" aria-pressed="false" data-view="simple">Đơn</button>
+              <button type="button" aria-pressed="true" data-view="ongoing">Đang diễn ra</button>
+              <button type="button" aria-pressed="false" data-view="finished">Kết quả</button>
+              <button type="button" aria-pressed="false" data-view="duration">Thời lượng</button>
+            </div>
+          </div>
+          <div class="timeline-visual" data-time="present" data-current="ongoing" aria-hidden="true">
+            <div class="timeline-axis"></div>
+            <div class="timeline-action"></div>
+            <div class="timeline-point"></div>
+            <div class="timeline-label">Ngay bây giờ</div>
+            <span class="axis-past">Trước mốc</span>
+            <span class="axis-later">Sau mốc</span>
+          </div>
+          <div class="timeline-example" aria-live="polite" aria-atomic="true">
+            <p class="timeline-name">Hiện tại tiếp diễn</p>
+            <p class="timeline-en" lang="en">Mai <strong>is studying</strong> English right now.</p>
+            <p class="timeline-vi">Mai đang học tiếng Anh ngay bây giờ.</p>
+            <p class="timeline-why"><i lang="en">Right now</i> chỉ lúc bạn nhìn thấy hoạt động. Is studying mô tả việc đang diễn ra lúc ấy.</p>
+          </div>
+          <a class="timeline-lesson" href="#bai-2">Xem bài này</a>
         </div>
-        <div class="timeline-visual" data-current="ongoing" aria-hidden="true">
-          <div class="timeline-axis"></div>
-          <div class="timeline-action"></div>
-          <div class="timeline-point"></div>
-          <div class="timeline-label">8 giờ tối qua</div>
-          <span class="axis-past">Trước đó</span>
-          <span class="axis-later">Sau đó</span>
-        </div>
-        <div class="timeline-example" aria-live="polite" aria-atomic="true">
-          <p class="timeline-en" lang="en">I was cooking at eight.</p>
-          <p class="timeline-vi">Lúc tám giờ, mình đang nấu ăn.</p>
-        </div>
-        <noscript>
-          <p class="no-script-example"><strong lang="en">I had finished cooking by eight.</strong> Đến tám giờ, mình đã nấu xong.</p>
-          <p class="no-script-example"><strong lang="en">I had been cooking for an hour by eight.</strong> Đến tám giờ, mình đã nấu được một tiếng.</p>
-        </noscript>
       </div>
     </section>
 
@@ -112,7 +128,7 @@
         </div>
         <div class="notation">
           <p><strong>S</strong> là chủ ngữ. <strong>V1</strong> là nguyên mẫu, <strong>V2</strong> là dạng quá khứ, <strong>V3</strong> là quá khứ phân từ.</p>
-          <p><code lang="en">go → went → gone</code><span class="notation-types"><b>+</b> Khẳng định <b>−</b> Phủ định <b>?</b> Hỏi có/không</span></p>
+          <p><code lang="en">go → went → gone</code><a href="#dong-tu-bat-quy-tac">Tra V2 và V3</a><span class="notation-types"><b>+</b> Khẳng định <b>−</b> Phủ định <b>?</b> Hỏi có/không</span></p>
         </div>
         <div id="lesson-groups">
           <section class="lesson-group" data-time="present" aria-labelledby="group-0">
@@ -146,6 +162,13 @@
                 <div class="lesson-depth">
                   <h4>Hiểu bản chất</h4>
                   <p>Hãy tưởng tượng bạn đang mô tả một tuần điển hình. Câu hiện tại đơn cho người nghe biết một việc đúng nói chung, kể cả khi việc đó chẳng diễn ra vào giây phút bạn nói.</p>
+                  <figure class="tense-scene" data-moment="Mỗi tối">
+                    <figcaption>Tình huống</figcaption>
+                    <p class="scene-context">Mai có lịch tự học lặp lại sau bữa tối. Một người hỏi bạn ấy thường làm gì vào buổi tối.</p>
+                    <p class="scene-en" lang="en">Mai <strong>studies</strong> English every evening.</p>
+                    <p class="scene-vi">Mai học tiếng Anh mỗi tối.</p>
+                    <p class="scene-why"><i lang="en">Every evening</i> cho biết việc học là một thói quen. Chủ ngữ Mai là số ít nên study đổi thành studies.</p>
+                  </figure>
                   <h5>Phân tích một câu</h5>
                   <div class="worked-example">
                     <p class="worked-en" lang="en">Does your sister drive to work every day?</p>
@@ -210,6 +233,13 @@
                 <div class="lesson-depth">
                   <h4>Hiểu bản chất</h4>
                   <p>Thì tiếp diễn cho người nghe nhìn vào bên trong một hoạt động hoặc một giai đoạn. Giai đoạn ấy có thể dài hơn thời điểm nói.</p>
+                  <figure class="tense-scene" data-moment="Ngay bây giờ">
+                    <figcaption>Tình huống</figcaption>
+                    <p class="scene-context">Bạn định gọi Mai, nhưng thấy bạn ấy đang đeo tai nghe và làm bài.</p>
+                    <p class="scene-en" lang="en">Mai <strong>is studying</strong> English right now.</p>
+                    <p class="scene-vi">Mai đang học tiếng Anh ngay bây giờ.</p>
+                    <p class="scene-why"><i lang="en">Right now</i> chỉ lúc bạn nhìn thấy hoạt động. Is studying mô tả việc đang diễn ra lúc ấy.</p>
+                  </figure>
                   <h5>Phân tích một câu</h5>
                   <div class="worked-example">
                     <p class="worked-en" lang="en">My train line is closed, so I’m taking the bus this week.</p>
@@ -275,6 +305,13 @@
                 <div class="lesson-depth">
                   <h4>Hiểu bản chất</h4>
                   <p>Mốc nhìn là bây giờ. Hãy hỏi việc trước đây giúp giải thích điều gì ở hiện tại, chẳng hạn mình có thể cho mượn sách vì đã đọc xong.</p>
+                  <figure class="tense-scene" data-moment="Tính đến bây giờ">
+                    <figcaption>Tình huống</figcaption>
+                    <p class="scene-context">Thầy hỏi Mai đã hoàn thành bao nhiêu bài trong tuần này. Mai mở danh sách và đếm số bài đã xong.</p>
+                    <p class="scene-en" lang="en">Mai <strong>has finished</strong> three units so far.</p>
+                    <p class="scene-vi">Tính đến giờ, Mai đã học xong ba bài.</p>
+                    <p class="scene-why"><i lang="en">So far</i> đặt điểm đếm ở hiện tại. Three units là số bài đã hoàn thành.</p>
+                  </figure>
                   <h5>Phân tích một câu</h5>
                   <div class="worked-example">
                     <p class="worked-en" lang="en">I’ve sent three emails so far today.</p>
@@ -340,6 +377,13 @@
                 <div class="lesson-depth">
                   <h4>Hiểu bản chất</h4>
                   <p>Mốc là bây giờ. Hoạt động bắt đầu trước đó, và người nói tập trung vào quá trình đã diễn ra cho tới gần mốc này. Hoạt động có thể tiếp tục hoặc vừa dừng.</p>
+                  <figure class="tense-scene" data-moment="Tới bây giờ">
+                    <figcaption>Tình huống</figcaption>
+                    <p class="scene-context">Mai bắt đầu học lúc 7 giờ và bây giờ là 8 giờ. Bạn ấy vẫn đang ngồi học.</p>
+                    <p class="scene-en" lang="en">Mai <strong>has been studying</strong> English for an hour.</p>
+                    <p class="scene-vi">Mai đã học tiếng Anh được một tiếng.</p>
+                    <p class="scene-why"><i lang="en">For an hour</i> đo thời gian học tính đến bây giờ. Câu để ngỏ số bài đã hoàn thành.</p>
+                  </figure>
                   <h5>Phân tích một câu</h5>
                   <div class="worked-example">
                     <p class="worked-en" lang="en">I’m out of breath because I’ve been carrying boxes upstairs.</p>
@@ -409,6 +453,13 @@
                 <div class="lesson-depth">
                   <h4>Hiểu bản chất</h4>
                   <p>Hình dung bạn đang kể lại chuyện hôm qua. Mỗi động từ quá khứ đơn có thể đẩy câu chuyện tiến thêm một bước.</p>
+                  <figure class="tense-scene" data-moment="Tối qua">
+                    <figcaption>Tình huống</figcaption>
+                    <p class="scene-context">Sáng nay bạn kể lại Mai đã làm gì vào tối qua. Buổi tối đó đã qua.</p>
+                    <p class="scene-en" lang="en">Mai <strong>studied</strong> English yesterday evening.</p>
+                    <p class="scene-vi">Mai học tiếng Anh tối qua.</p>
+                    <p class="scene-why"><i lang="en">Yesterday evening</i> chỉ thời gian của một việc đã xảy ra. Study ở quá khứ đơn là studied.</p>
+                  </figure>
                   <h5>Phân tích một câu</h5>
                   <div class="worked-example">
                     <p class="worked-en" lang="en">I lived in Đà Nẵng for three years before I moved to Huế.</p>
@@ -473,6 +524,13 @@
                 <div class="lesson-depth">
                   <h4>Hiểu bản chất</h4>
                   <p>Chọn một thời điểm trong quá khứ, rồi hình dung việc gì đang diễn ra quanh thời điểm đó. Thì tiếp diễn đưa bạn vào giữa cảnh đang kể.</p>
+                  <figure class="tense-scene" data-moment="8 giờ tối qua">
+                    <figcaption>Tình huống</figcaption>
+                    <p class="scene-context">Bạn gọi lúc 8 giờ tối qua. Mai đang học và nghe máy giữa buổi.</p>
+                    <p class="scene-en" lang="en">Mai <strong>was studying</strong> English at eight last night.</p>
+                    <p class="scene-vi">Lúc 8 giờ tối qua, Mai đang học tiếng Anh.</p>
+                    <p class="scene-why"><i lang="en">At eight last night</i> giống một điểm trên trục thời gian. Tại điểm đó, việc học đang diễn ra.</p>
+                  </figure>
                   <h5>Phân tích một câu</h5>
                   <div class="worked-example">
                     <p class="worked-en" lang="en">We were walking home when it started to rain.</p>
@@ -536,6 +594,13 @@
                 <div class="lesson-depth">
                   <h4>Hiểu bản chất</h4>
                   <p>Trước hết, xác định sự kiện tạo mốc quá khứ. Rồi lùi thêm một bước để xem việc gì đã xảy ra tính đến mốc đó.</p>
+                  <figure class="tense-scene" data-moment="Đến 8 giờ tối qua">
+                    <figcaption>Tình huống</figcaption>
+                    <p class="scene-context">Khi bạn hỏi lúc 8 giờ tối qua, Mai đã gấp sách vì học xong trước đó.</p>
+                    <p class="scene-en" lang="en">Mai <strong>had finished</strong> the unit by eight last night.</p>
+                    <p class="scene-vi">Đến 8 giờ tối qua, Mai đã học xong bài.</p>
+                    <p class="scene-why"><i lang="en">By eight last night</i> đặt hạn kiểm tra trong quá khứ. Had finished cho biết bài đã xong trước hoặc chậm nhất đến mốc.</p>
+                  </figure>
                   <h5>Phân tích một câu</h5>
                   <div class="worked-example">
                     <p class="worked-en" lang="en">By the time I got to the cinema, the film had already begun.</p>
@@ -599,6 +664,13 @@
                 <div class="lesson-depth">
                   <h4>Hiểu bản chất</h4>
                   <p>Mốc đã qua. Lùi từ mốc ấy về trước để xem một hoạt động đã kéo dài bao lâu hoặc dẫn đến tình trạng gì.</p>
+                  <figure class="tense-scene" data-moment="Lúc bạn gọi">
+                    <figcaption>Tình huống</figcaption>
+                    <p class="scene-context">Mai học từ 7 giờ. Bạn gọi lúc 8 giờ tối qua và bạn ấy nói đã học được một tiếng.</p>
+                    <p class="scene-en" lang="en">Mai <strong>had been studying</strong> for an hour when I called.</p>
+                    <p class="scene-vi">Khi mình gọi, Mai đã học được một tiếng.</p>
+                    <p class="scene-why"><i lang="en">When I called</i> đặt mốc quá khứ. For an hour đo thời lượng của buổi học trước mốc đó.</p>
+                  </figure>
                   <h5>Phân tích một câu</h5>
                   <div class="worked-example">
                     <p class="worked-en" lang="en">When the doctor saw me, I had been coughing for a week.</p>
@@ -664,6 +736,13 @@
                 <div class="lesson-depth">
                   <h4>Hiểu bản chất</h4>
                   <p><i lang='en'>Will</i> thường cho biết người nói quyết định, cam kết hoặc dự đoán điều gì ở thời điểm nói. Nghe tình huống trước khi nhìn cụm chỉ ngày giờ.</p>
+                  <figure class="tense-scene" data-moment="Tối nay">
+                    <figcaption>Tình huống</figcaption>
+                    <p class="scene-context">Mai vừa biết ngày mai có bài kiểm tra và quyết định tối nay sẽ học.</p>
+                    <p class="scene-en" lang="en">Mai <strong>will study</strong> English tonight.</p>
+                    <p class="scene-vi">Mai sẽ học tiếng Anh tối nay.</p>
+                    <p class="scene-why"><i lang="en">Tonight</i> chỉ thời gian tương lai. Ngữ cảnh vừa có quyết định làm will tự nhiên.</p>
+                  </figure>
                   <h5>Phân tích một câu</h5>
                   <div class="worked-example">
                     <p class="worked-en" lang="en">“We’re out of bread.” “I’ll buy some on my way home.”</p>
@@ -728,6 +807,13 @@
                 <div class="lesson-depth">
                   <h4>Hiểu bản chất</h4>
                   <p>Đặt mình ở một giờ trong tương lai và hình dung hoạt động vào giờ ấy. Câu thường giúp người nghe biết lúc nào bạn bận hoặc một việc sẽ diễn ra theo lịch.</p>
+                  <figure class="tense-scene" data-moment="8 giờ tối nay">
+                    <figcaption>Tình huống</figcaption>
+                    <p class="scene-context">Buổi học của Mai từ 7 giờ đến 9 giờ tối nay. Bạn muốn biết lúc 8 giờ có gọi được cho Mai không.</p>
+                    <p class="scene-en" lang="en">Mai <strong>will be studying</strong> English at eight tonight.</p>
+                    <p class="scene-vi">Lúc 8 giờ tối nay, Mai sẽ đang học tiếng Anh.</p>
+                    <p class="scene-why"><i lang="en">At eight tonight</i> chọn một điểm nằm giữa buổi học. Will be studying mô tả việc sẽ đang diễn ra tại điểm đó.</p>
+                  </figure>
                   <h5>Phân tích một câu</h5>
                   <div class="worked-example">
                     <p class="worked-en" lang="en">Don’t call me at ten tomorrow. I’ll be presenting then.</p>
@@ -790,6 +876,13 @@
                 <div class="lesson-depth">
                   <h4>Hiểu bản chất</h4>
                   <p>Dùng một hạn chót trong tương lai làm điểm kiểm tra. Hãy tưởng tượng đến hạn đó rồi hỏi việc gì đã xong hoặc có thể đếm được.</p>
+                  <figure class="tense-scene" data-moment="Đến 8 giờ tối nay">
+                    <figcaption>Tình huống</figcaption>
+                    <p class="scene-context">Mai định học xong trước khi bạn gọi lúc 8 giờ. Điều bạn cần biết lúc gọi là bài đã xong chưa.</p>
+                    <p class="scene-en" lang="en">Mai <strong>will have finished</strong> the unit by eight tonight.</p>
+                    <p class="scene-vi">Đến 8 giờ tối nay, Mai sẽ học xong bài.</p>
+                    <p class="scene-why"><i lang="en">By eight tonight</i> đặt hạn ở tương lai. Will have finished cho biết kết quả tới hạn.</p>
+                  </figure>
                   <h5>Phân tích một câu</h5>
                   <div class="worked-example">
                     <p class="worked-en" lang="en">By the time the guests arrive, we’ll have set the table.</p>
@@ -852,6 +945,13 @@
                 <div class="lesson-depth">
                   <h4>Hiểu bản chất</h4>
                   <p>Chọn một mốc tương lai, rồi đo thời gian hoạt động đã kéo dài tính đến mốc ấy. Hoạt động có thể bắt đầu trước bây giờ hoặc bắt đầu sau bây giờ, miễn là nó bắt đầu trước mốc đang xét.</p>
+                  <figure class="tense-scene" data-moment="Đến 8 giờ tối nay">
+                    <figcaption>Tình huống</figcaption>
+                    <p class="scene-context">Mai định bắt đầu lúc 7 giờ tối nay và vẫn còn học lúc 8 giờ. Khi đó, buổi học sẽ kéo dài được một tiếng.</p>
+                    <p class="scene-en" lang="en">Mai <strong>will have been studying</strong> for an hour by eight tonight.</p>
+                    <p class="scene-vi">Đến 8 giờ tối nay, Mai sẽ học được một tiếng.</p>
+                    <p class="scene-why"><i lang="en">By eight tonight</i> đặt mốc tương lai. For an hour đo đoạn kéo dài từ 7 giờ đến mốc 8 giờ.</p>
+                  </figure>
                   <h5>Phân tích một câu</h5>
                   <div class="worked-example">
                     <p class="worked-en" lang="en">By 5 p.m. tomorrow, I’ll have been driving for four hours.</p>
@@ -917,6 +1017,13 @@
                 <div class="lesson-depth">
                   <h4>Hiểu bản chất</h4>
                   <p>Cấu trúc này nối tương lai với điều đã có ở hiện tại. Đó có thể là ý định từ trước hoặc dấu hiệu mà người nói quan sát được.</p>
+                  <figure class="tense-scene" data-moment="Sau bữa tối">
+                    <figcaption>Tình huống</figcaption>
+                    <p class="scene-context">Từ buổi sáng, Mai đã lên kế hoạch ăn tối xong sẽ mở sách học.</p>
+                    <p class="scene-en" lang="en">Mai <strong>is going to study</strong> English after dinner.</p>
+                    <p class="scene-vi">Mai định học tiếng Anh sau bữa tối.</p>
+                    <p class="scene-why"><i lang="en">After dinner</i> cho biết thời gian thực hiện. Is going to thể hiện dự định đã có từ trước.</p>
+                  </figure>
                   <h5>Phân tích một câu</h5>
                   <div class="worked-example">
                     <p class="worked-en" lang="en">Look at that wobbling shelf. It’s going to fall.</p>
@@ -988,6 +1095,149 @@
           </table>
         </div>
         <p class="note review-tip"><strong>Mẹo dựng công thức</strong> Tiếp diễn có <code>be + V-ing</code>. Hoàn thành có <code>have + V3</code>. Khi ghép hai ý, <i lang="en">be</i> chuyển thành <i lang="en">been</i>, như <i lang="en">had been working</i>.</p>
+      </section>
+
+      <section class="course references" id="tra-cuu" aria-labelledby="reference-title">
+        <div class="section-heading">
+          <h2 id="reference-title">Tra cứu ngữ pháp</h2>
+          <p>Tìm vai trò của một từ trong câu hoặc tra V2 và V3 khi chia thì.</p>
+        </div>
+        <nav class="reference-links" aria-label="Mục lục tra cứu">
+          <a href="#tu-loai">Phân biệt từ loại</a>
+          <a href="#dong-tu-bat-quy-tac">Động từ bất quy tắc</a>
+        </nav>
+
+        <section class="reference-section" id="tu-loai" aria-labelledby="word-class-title">
+          <h3 id="word-class-title">Phân biệt từ loại</h3>
+          <p class="reference-lead">Xem từ đó đang làm gì trong câu. Chữ được tô màu là từ cần xác định.</p>
+          <div class="reference-table word-table table-scroll" role="region" aria-label="Bảng phân biệt 9 từ loại" tabindex="0">
+            <table>
+              <thead><tr><th scope="col">Từ loại</th><th scope="col">Vai trò và vị trí</th><th scope="col">Ví dụ</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Danh từ<span class="reference-secondary" lang="en">Noun · n.</span></th><td>Chỉ người, vật, nơi chốn, sự việc hoặc khái niệm. Có thể làm chủ ngữ hay tân ngữ.</td><td><span lang="en">The <mark>teacher</mark> opened the door.</span><span class="reference-secondary">Giáo viên mở cửa.</span></td></tr>
+                <tr><th scope="row">Đại từ<span class="reference-secondary" lang="en">Pronoun · pron.</span></th><td>Thay cho danh từ hoặc cụm danh từ, thường để tránh lặp.</td><td><span lang="en"><mark>She</mark> opened it.</span><span class="reference-secondary">Cô ấy mở nó.</span></td></tr>
+                <tr><th scope="row">Động từ<span class="reference-secondary" lang="en">Verb · v.</span></th><td>Diễn tả hành động hoặc trạng thái. Khi chia thì, hãy xác định động từ và trợ động từ trước.</td><td><span lang="en">Mai <mark>studies</mark> English.</span><span class="reference-secondary">Mai học tiếng Anh.</span></td></tr>
+                <tr><th scope="row">Tính từ<span class="reference-secondary" lang="en">Adjective · adj.</span></th><td>Mô tả danh từ. Thường đứng trước danh từ hoặc sau động từ nối như <i lang='en'>be</i>.</td><td><span lang="en">This lesson is <mark>short</mark>.</span><span class="reference-secondary">Bài này ngắn.</span></td></tr>
+                <tr><th scope="row">Trạng từ<span class="reference-secondary" lang="en">Adverb · adv.</span></th><td>Bổ nghĩa cho động từ, tính từ, trạng từ khác hoặc cả câu. Có thể chỉ cách thức, mức độ, tần suất hay thời gian.</td><td><span lang="en">He speaks <mark>slowly</mark>.</span><span class="reference-secondary">Anh ấy nói chậm.</span></td></tr>
+                <tr><th scope="row">Giới từ<span class="reference-secondary" lang="en">Preposition · prep.</span></th><td>Nêu quan hệ như thời gian, vị trí hoặc hướng. Thường đứng trước một cụm danh từ.</td><td><span lang="en">We meet <mark>after</mark> lunch.</span><span class="reference-secondary">Chúng mình gặp nhau sau bữa trưa.</span></td></tr>
+                <tr><th scope="row">Từ hạn định<span class="reference-secondary" lang="en">Determiner · det.</span></th><td>Đứng trước danh từ để xác định đối tượng, sự sở hữu hoặc số lượng. <i lang='en'>A, an, the</i> là một nhóm từ hạn định.</td><td><span lang="en"><mark>These</mark> books are mine.</span><span class="reference-secondary">Những cuốn sách này là của mình.</span></td></tr>
+                <tr><th scope="row">Liên từ<span class="reference-secondary" lang="en">Conjunction · conj.</span></th><td>Nối từ, cụm từ hoặc mệnh đề. Có thể diễn tả sự bổ sung, đối lập hay nguyên nhân.</td><td><span lang="en">I stayed home <mark>because</mark> it rained.</span><span class="reference-secondary">Mình ở nhà vì trời mưa.</span></td></tr>
+                <tr><th scope="row">Thán từ<span class="reference-secondary" lang="en">Interjection · interj.</span></th><td>Thể hiện cảm xúc hoặc phản ứng, thường đứng riêng hoặc ở đầu câu.</td><td><span lang="en"><mark>Wow!</mark> That was quick.</span><span class="reference-secondary">Ồ! Nhanh thật.</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="reference-examples">
+            <h4>Cùng một từ, hai vai trò</h4>
+            <p><i lang="en">I <mark>work</mark> at home.</i> <strong>Động từ.</strong> <i lang="en">Work</i> nói người đó làm gì.</p>
+            <p><i lang="en">I finished my <mark>work</mark>.</i> <strong>Danh từ.</strong> <i lang="en">My work</i> là phần công việc đã làm xong.</p>
+          </div>
+          <p class="reference-tip"><strong>Đuôi từ là gợi ý.</strong> <code>-tion</code> thường gặp ở danh từ, <code>-ize</code> ở động từ, <code>-ful</code> ở tính từ và <code>-ly</code> ở trạng từ. Hãy kiểm tra vai trò trong câu, vì <i lang="en">friendly</i> vẫn là tính từ.</p>
+          <p class="reference-source">Đọc thêm <a href="https://zim.vn/tu-loai-trong-tieng-anh">chín từ loại của ZIM</a> và <a href="https://www.sydney.edu.au/content/dam/students/documents/learning-resources/learning-centre/writing/basic-grammatical-units.pdf#page=14">bảng từ loại của Đại học Sydney</a>.</p>
+        </section>
+
+        <section class="reference-section" id="dong-tu-bat-quy-tac" aria-labelledby="irregular-title">
+          <h3 id="irregular-title">Động từ bất quy tắc</h3>
+          <p class="reference-lead">Dùng V2 trong câu quá khứ đơn khẳng định. Dùng V3 sau <i lang="en">have, has, had</i> trong các thì hoàn thành.</p>
+          <div class="reference-examples verb-example">
+            <p><i lang="en">Mai <mark>went</mark> home yesterday.</i> <strong>V2.</strong> Câu kể việc hôm qua.</p>
+            <p><i lang="en">Mai has <mark>gone</mark> home.</i> <strong>V3.</strong> Câu cho biết Mai đã về rồi.</p>
+          </div>
+          <div class="verb-controls" id="verb-controls" hidden>
+            <label for="verb-search">Tìm động từ hoặc nghĩa tiếng Việt</label>
+            <input type="search" id="verb-search" placeholder="Ví dụ: go, went hoặc đi" aria-controls="verb-table" autocomplete="off">
+            <p id="verb-result" role="status">71 động từ</p>
+          </div>
+          <div class="reference-table verb-table table-scroll" role="region" aria-label="Bảng động từ bất quy tắc có thể cuộn" tabindex="0">
+            <table id="verb-table">
+              <thead><tr><th scope="col" title="Nguyên mẫu">V1</th><th scope="col" title="Quá khứ đơn">V2</th><th scope="col" title="Quá khứ phân từ">V3</th><th scope="col">Nghĩa</th></tr></thead>
+              <tbody>
+                <tr class="verb-group"><th scope="rowgroup" colspan="4">V1 = V2 = V3</th></tr>
+                <tr data-verb><th scope="row" lang="en">cost</th><td lang="en">cost</td><td lang="en">cost</td><td>trị giá, tiêu tốn</td></tr>
+                <tr data-verb><th scope="row" lang="en">cut</th><td lang="en">cut</td><td lang="en">cut</td><td>cắt, thái</td></tr>
+                <tr data-verb><th scope="row" lang="en">hit</th><td lang="en">hit</td><td lang="en">hit</td><td>đánh, đập</td></tr>
+                <tr data-verb><th scope="row" lang="en">let</th><td lang="en">let</td><td lang="en">let</td><td>cho phép</td></tr>
+                <tr data-verb><th scope="row" lang="en">put</th><td lang="en">put</td><td lang="en">put</td><td>đặt, để</td></tr>
+                <tr data-verb><th scope="row" lang="en">read /riːd/</th><td lang="en">read /red/</td><td lang="en">read /red/</td><td>đọc</td></tr>
+                <tr data-verb><th scope="row" lang="en">set</th><td lang="en">set</td><td lang="en">set</td><td>cài đặt, bố trí, đặt cho đúng</td></tr>
+              </tbody>
+              <tbody>
+                <tr class="verb-group"><th scope="rowgroup" colspan="4">V2 = V3</th></tr>
+                <tr data-verb><th scope="row" lang="en">bring</th><td lang="en">brought</td><td lang="en">brought</td><td>mang cho, cầm cho, mang theo</td></tr>
+                <tr data-verb><th scope="row" lang="en">build</th><td lang="en">built</td><td lang="en">built</td><td>xây dựng</td></tr>
+                <tr data-verb><th scope="row" lang="en">burn</th><td lang="en">burned / burnt</td><td lang="en">burned / burnt</td><td>đốt cháy</td></tr>
+                <tr data-verb><th scope="row" lang="en">buy</th><td lang="en">bought</td><td lang="en">bought</td><td>mua</td></tr>
+                <tr data-verb><th scope="row" lang="en">catch</th><td lang="en">caught</td><td lang="en">caught</td><td>chụp lấy, bắt lấy</td></tr>
+                <tr data-verb><th scope="row" lang="en">dream</th><td lang="en">dreamed / dreamt</td><td lang="en">dreamed / dreamt</td><td>mơ mộng</td></tr>
+                <tr data-verb><th scope="row" lang="en">feed</th><td lang="en">fed</td><td lang="en">fed</td><td>cho ăn, chăn</td></tr>
+                <tr data-verb><th scope="row" lang="en">feel</th><td lang="en">felt</td><td lang="en">felt</td><td>cảm thấy</td></tr>
+                <tr data-verb><th scope="row" lang="en">find</th><td lang="en">found</td><td lang="en">found</td><td>tìm thấy</td></tr>
+                <tr data-verb><th scope="row" lang="en">get</th><td lang="en">got</td><td lang="en">got</td><td>tới, đến, nhận được, mua</td></tr>
+                <tr data-verb><th scope="row" lang="en">have</th><td lang="en">had</td><td lang="en">had</td><td>có, tắm, ăn, uống</td></tr>
+                <tr data-verb><th scope="row" lang="en">hear</th><td lang="en">heard</td><td lang="en">heard</td><td>nghe thấy</td></tr>
+                <tr data-verb><th scope="row" lang="en">hold</th><td lang="en">held</td><td lang="en">held</td><td>cầm, nắm, ôm, tổ chức</td></tr>
+                <tr data-verb><th scope="row" lang="en">keep</th><td lang="en">kept</td><td lang="en">kept</td><td>giữ gìn, giữ lại</td></tr>
+                <tr data-verb><th scope="row" lang="en">learn</th><td lang="en">learned / learnt</td><td lang="en">learned / learnt</td><td>học</td></tr>
+                <tr data-verb><th scope="row" lang="en">leave</th><td lang="en">left</td><td lang="en">left</td><td>rời đi, khởi hành, bỏ lại</td></tr>
+                <tr data-verb><th scope="row" lang="en">lend</th><td lang="en">lent</td><td lang="en">lent</td><td>cho vay, cho mượn</td></tr>
+                <tr data-verb><th scope="row" lang="en">lose</th><td lang="en">lost</td><td lang="en">lost</td><td>mất, thua, thi trượt, lạc (đường)</td></tr>
+                <tr data-verb><th scope="row" lang="en">make</th><td lang="en">made</td><td lang="en">made</td><td>làm</td></tr>
+                <tr data-verb><th scope="row" lang="en">meet</th><td lang="en">met</td><td lang="en">met</td><td>gặp</td></tr>
+                <tr data-verb><th scope="row" lang="en">pay</th><td lang="en">paid</td><td lang="en">paid</td><td>trả tiền, thanh toán</td></tr>
+                <tr data-verb><th scope="row" lang="en">say</th><td lang="en">said</td><td lang="en">said</td><td>nói</td></tr>
+                <tr data-verb><th scope="row" lang="en">sell</th><td lang="en">sold</td><td lang="en">sold</td><td>bán</td></tr>
+                <tr data-verb><th scope="row" lang="en">send</th><td lang="en">sent</td><td lang="en">sent</td><td>gửi</td></tr>
+                <tr data-verb><th scope="row" lang="en">sit</th><td lang="en">sat</td><td lang="en">sat</td><td>ngồi</td></tr>
+                <tr data-verb><th scope="row" lang="en">sleep</th><td lang="en">slept</td><td lang="en">slept</td><td>ngủ</td></tr>
+                <tr data-verb><th scope="row" lang="en">spend</th><td lang="en">spent</td><td lang="en">spent</td><td>tiêu tiền, dành thời gian</td></tr>
+                <tr data-verb><th scope="row" lang="en">stand</th><td lang="en">stood</td><td lang="en">stood</td><td>đứng</td></tr>
+                <tr data-verb><th scope="row" lang="en">teach</th><td lang="en">taught</td><td lang="en">taught</td><td>dạy</td></tr>
+                <tr data-verb><th scope="row" lang="en">tell</th><td lang="en">told</td><td lang="en">told</td><td>kể, nói, bảo, yêu cầu</td></tr>
+                <tr data-verb><th scope="row" lang="en">think</th><td lang="en">thought</td><td lang="en">thought</td><td>nghĩ</td></tr>
+                <tr data-verb><th scope="row" lang="en">understand</th><td lang="en">understood</td><td lang="en">understood</td><td>hiểu</td></tr>
+                <tr data-verb><th scope="row" lang="en">win</th><td lang="en">won</td><td lang="en">won</td><td>chiến thắng</td></tr>
+              </tbody>
+              <tbody>
+                <tr class="verb-group"><th scope="rowgroup" colspan="4">V1, V2 và V3 khác nhau</th></tr>
+                <tr data-verb><th scope="row" lang="en">begin</th><td lang="en">began</td><td lang="en">begun</td><td>bắt đầu</td></tr>
+                <tr data-verb><th scope="row" lang="en">break</th><td lang="en">broke</td><td lang="en">broken</td><td>làm vỡ, làm hỏng</td></tr>
+                <tr data-verb><th scope="row" lang="en">choose</th><td lang="en">chose</td><td lang="en">chosen</td><td>chọn lựa</td></tr>
+                <tr data-verb><th scope="row" lang="en">do</th><td lang="en">did</td><td lang="en">done</td><td>làm</td></tr>
+                <tr data-verb><th scope="row" lang="en">draw</th><td lang="en">drew</td><td lang="en">drawn</td><td>vẽ</td></tr>
+                <tr data-verb><th scope="row" lang="en">drink</th><td lang="en">drank</td><td lang="en">drunk</td><td>uống</td></tr>
+                <tr data-verb><th scope="row" lang="en">drive</th><td lang="en">drove</td><td lang="en">driven</td><td>lái xe</td></tr>
+                <tr data-verb><th scope="row" lang="en">eat</th><td lang="en">ate</td><td lang="en">eaten</td><td>ăn</td></tr>
+                <tr data-verb><th scope="row" lang="en">fall</th><td lang="en">fell</td><td lang="en">fallen</td><td>ngã</td></tr>
+                <tr data-verb><th scope="row" lang="en">fly</th><td lang="en">flew</td><td lang="en">flown</td><td>bay</td></tr>
+                <tr data-verb><th scope="row" lang="en">forget</th><td lang="en">forgot</td><td lang="en">forgotten</td><td>quên</td></tr>
+                <tr data-verb><th scope="row" lang="en">give</th><td lang="en">gave</td><td lang="en">given</td><td>đưa cho</td></tr>
+                <tr data-verb><th scope="row" lang="en">go</th><td lang="en">went</td><td lang="en">gone</td><td>đi</td></tr>
+                <tr data-verb><th scope="row" lang="en">grow</th><td lang="en">grew</td><td lang="en">grown</td><td>lớn lên, mọc, trồng</td></tr>
+                <tr data-verb><th scope="row" lang="en">know</th><td lang="en">knew</td><td lang="en">known</td><td>biết</td></tr>
+                <tr data-verb><th scope="row" lang="en">ride</th><td lang="en">rode</td><td lang="en">ridden</td><td>cưỡi, đạp xe, lái xe, chèo thuyền</td></tr>
+                <tr data-verb><th scope="row" lang="en">ring</th><td lang="en">rang</td><td lang="en">rung</td><td>rung, reo chuông, gọi điện thoại</td></tr>
+                <tr data-verb><th scope="row" lang="en">see</th><td lang="en">saw</td><td lang="en">seen</td><td>nhìn thấy, gặp</td></tr>
+                <tr data-verb><th scope="row" lang="en">show</th><td lang="en">showed</td><td lang="en">shown</td><td>chỉ cho thấy</td></tr>
+                <tr data-verb><th scope="row" lang="en">sing</th><td lang="en">sang</td><td lang="en">sung</td><td>hát</td></tr>
+                <tr data-verb><th scope="row" lang="en">speak</th><td lang="en">spoke</td><td lang="en">spoken</td><td>nói</td></tr>
+                <tr data-verb><th scope="row" lang="en">steal</th><td lang="en">stole</td><td lang="en">stolen</td><td>ăn trộm, ăn cắp</td></tr>
+                <tr data-verb><th scope="row" lang="en">swim</th><td lang="en">swam</td><td lang="en">swum</td><td>bơi</td></tr>
+                <tr data-verb><th scope="row" lang="en">take</th><td lang="en">took</td><td lang="en">taken</td><td>cầm theo cái gì, đưa ai đi đâu</td></tr>
+                <tr data-verb><th scope="row" lang="en">throw</th><td lang="en">threw</td><td lang="en">thrown</td><td>ném, vứt</td></tr>
+                <tr data-verb><th scope="row" lang="en">wake</th><td lang="en">woke</td><td lang="en">woken</td><td>thức giấc</td></tr>
+                <tr data-verb><th scope="row" lang="en">wear</th><td lang="en">wore</td><td lang="en">worn</td><td>mặc, đội, đeo</td></tr>
+                <tr data-verb><th scope="row" lang="en">write</th><td lang="en">wrote</td><td lang="en">written</td><td>viết</td></tr>
+              </tbody>
+              <tbody>
+                <tr class="verb-group"><th scope="rowgroup" colspan="4">V1 = V3</th></tr>
+                <tr data-verb><th scope="row" lang="en">become</th><td lang="en">became</td><td lang="en">become</td><td>trở thành, trở nên</td></tr>
+                <tr data-verb><th scope="row" lang="en">come</th><td lang="en">came</td><td lang="en">come</td><td>tới, đến</td></tr>
+                <tr data-verb><th scope="row" lang="en">run</th><td lang="en">ran</td><td lang="en">run</td><td>chạy</td></tr>
+              </tbody>
+            </table>
+            <p id="verb-empty" class="verb-empty" hidden>Không tìm thấy động từ. Thử một dạng khác hoặc một từ tiếng Việt ngắn hơn.</p>
+          </div>
+          <p class="reference-source">Theo <cite>Bảng động từ bất quy tắc</cite>, trang 74–75. Dạng <a href="https://www.cambridge.org/core/services/aop-file-manager/file/5bd88a176431f1de07115e71/216-Irregular-verbs.pdf#page=1"><i lang="en">build</i></a> và <a href="https://www.pearson.com/content/dam/one-dot-com/english/SampleMaterials/Digital/MyGrammarLab_Elementary.pdf#page=33"><i lang="en">burn</i></a> đã được đối chiếu khi nhập bảng.</p>
+        </section>
       </section>
 
       <section class="course practice" id="luyen-tap" aria-labelledby="practice-title">
